@@ -164,7 +164,7 @@ function getEvidenceBasisIncludingLibrary(articles = [], language = "es") {
     key: "library_jospt_guideline",
     available: true,
     label: isEnglish
-      ? "JOSPT clinical guide from the OpenPhysio Library"
+      ? "JOSPT clinical guide from the Atlas Physio Lab Library"
       : "Guía clínica JOSPT de la Biblioteca Atlas Physio Lab",
     explanation: direct
       ? isEnglish

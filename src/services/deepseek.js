@@ -309,7 +309,7 @@ async function generateClinicalChatAnswer({ question, intent, articles, messages
     .filter((m) => m.content);
 
   const system = `
-You are OpenPhysioAI Clinical Chat, a premium evidence-based assistant for physiotherapy and rehabilitation.
+You are Atlas Physio Lab Clinical Chat, a premium evidence-based assistant for physiotherapy and rehabilitation.
 Current date: ${new Date().toISOString().slice(0, 10)}.
 Answer in the same language as the user's latest question.
 
